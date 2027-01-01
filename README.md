@@ -104,5 +104,5 @@ The supporting log holds the captured responses and model versions. Its claim-ex
 
 ## Author
 
-**Ben Vicky**, AI Data Annotator and Business/Data Analyst
-[LinkedIn](#) | [Email](#)
+**Ben Vicky**, AI Evaluator & Quality assurance consultant and Business/Data Analyst
+[Threads](https://www.threads.com/@benedictvicky81) | [Email](vchinonso400@gmail.com)
